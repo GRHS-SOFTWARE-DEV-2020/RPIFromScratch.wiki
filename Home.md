@@ -1,1 +1,1 @@
-Welcome to the RPIFromScratch wiki!
+Welcome and don't get lost.
